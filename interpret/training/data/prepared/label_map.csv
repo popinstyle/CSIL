@@ -1,0 +1,83 @@
+Map,Maps,description,training_supported,train_rows,validation_rows,test_rows
+1,0,#Drug1 may increase the photosensitizing activities of #Drug2.,1,12,1,0
+2,1,#Drug1 may increase the anticholinergic activities of #Drug2.,1,546,61,0
+3,2,The bioavailability of #Drug2 can be decreased when combined with #Drug1.,1,52,6,0
+4,3,The metabolism of #Drug2 can be increased when combined with #Drug1.,1,14160,1573,128
+5,4,#Drug1 may decrease the vasoconstricting activities of #Drug2.,1,1,0,0
+6,5,#Drug1 may increase the anticoagulant activities of #Drug2.,1,1070,119,0
+7,6,#Drug1 may increase the ototoxic activities of #Drug2.,1,22,2,0
+8,7,The therapeutic efficacy of #Drug2 can be increased when used in combination with #Drug1.,1,6552,728,0
+9,8,#Drug1 may increase the hypoglycemic activities of #Drug2.,1,4956,551,0
+10,9,#Drug1 may increase the antihypertensive activities of #Drug2.,1,252,28,0
+11,10,The serum concentration of the active metabolites of #Drug2 can be reduced when #Drug2 is used in combination with #Drug1 resulting in a loss in efficacy.,1,51,6,0
+12,11,#Drug1 may decrease the anticoagulant activities of #Drug2.,1,500,56,0
+13,12,The absorption of #Drug2 can be decreased when combined with #Drug1.,1,83,9,0
+14,13,#Drug1 may decrease the bronchodilatory activities of #Drug2.,1,354,39,0
+15,14,#Drug1 may increase the cardiotoxic activities of #Drug2.,1,73,8,0
+16,15,#Drug1 may increase the central nervous system depressant (CNS depressant) activities of #Drug2.,1,37326,4147,0
+17,16,#Drug1 may decrease the neuromuscular blocking activities of #Drug2.,1,13,1,0
+18,17,#Drug1 can cause an increase in the absorption of #Drug2 resulting in an increased serum concentration and potentially a worsening of adverse effects.,1,79,9,0
+19,18,#Drug1 may increase the vasoconstricting activities of #Drug2.,1,1515,168,0
+20,19,#Drug1 may increase the QTc-prolonging activities of #Drug2.,1,446,50,0
+21,20,#Drug1 may increase the neuromuscular blocking activities of #Drug2.,1,1433,159,0
+22,21,#Drug1 may increase the adverse neuromuscular activities of #Drug2.,1,103,11,0
+23,22,#Drug1 may increase the stimulatory activities of #Drug2.,1,95,10,0
+24,23,#Drug1 may increase the hypocalcemic activities of #Drug2.,1,22,2,0
+25,24,#Drug1 may increase the atrioventricular blocking (AV block) activities of #Drug2.,1,98,11,0
+26,25,#Drug1 may decrease the antiplatelet activities of #Drug2.,1,1,1,0
+27,26,#Drug1 may increase the neuroexcitatory activities of #Drug2.,1,546,61,0
+28,27,#Drug1 may increase the orthostatic hypotensive activities of #Drug2.,1,1186,132,0
+29,28,The risk or severity of hypertension can be increased when #Drug2 is combined with #Drug1.,1,10168,1130,0
+30,29,#Drug1 may increase the sedative activities of #Drug2.,1,1087,121,0
+31,30,The risk or severity of QTc prolongation can be increased when #Drug1 is combined with #Drug2.,1,10980,1220,0
+32,31,#Drug1 may increase the immunosuppressive activities of #Drug2.,1,821,91,0
+33,32,#Drug1 may increase the neurotoxic activities of #Drug2.,1,386,43,0
+34,33,#Drug1 may increase the antipsychotic activities of #Drug2.,1,49,6,0
+35,34,#Drug1 may decrease the antihypertensive activities of #Drug2.,1,11444,1272,0
+36,35,#Drug1 may increase the vasodilatory activities of #Drug2.,1,218,24,0
+37,36,#Drug1 may increase the constipating activities of #Drug2.,1,380,42,0
+38,37,#Drug1 may increase the respiratory depressant activities of #Drug2.,1,59,6,0
+39,38,#Drug1 may increase the hypotensive and central nervous system depressant (CNS depressant) activities of #Drug2.,1,790,88,0
+40,39,The risk or severity of hyperkalemia can be increased when #Drug1 is combined with #Drug2.,1,3826,425,0
+41,40,The protein binding of #Drug2 can be decreased when combined with #Drug1.,1,79,9,0
+42,41,#Drug1 may increase the central neurotoxic activities of #Drug2.,1,1,0,0
+43,42,#Drug1 may decrease effectiveness of #Drug2 as a diagnostic agent.,1,265,29,0
+44,43,#Drug1 may increase the bronchoconstrictory activities of #Drug2.,1,40,4,0
+45,44,The metabolism of #Drug2 can be decreased when combined with #Drug1.,1,43223,4802,276
+46,45,#Drug1 may increase the myopathic rhabdomyolysis activities of #Drug2.,1,1486,165,0
+47,46,The risk or severity of adverse effects can be increased when #Drug1 is combined with #Drug2.,1,35517,3946,0
+48,47,#Drug1 may increase the hypercalcemic activities of #Drug2.,1,146,16,0
+49,48,#Drug1 may decrease the analgesic activities of #Drug2.,1,31,4,0
+50,49,#Drug1 may increase the antiplatelet activities of #Drug2.,1,136,15,0
+51,50,#Drug1 may increase the bradycardic activities of #Drug2.,1,2355,262,0
+52,51,#Drug1 may increase the hyponatremic activities of #Drug2.,1,152,17,0
+53,52,The risk or severity of hypotension can be increased when #Drug1 is combined with #Drug2.,1,869,97,0
+54,53,#Drug1 may increase the nephrotoxic activities of #Drug2.,1,4695,522,0
+55,54,#Drug1 may decrease the cardiotoxic activities of #Drug2.,1,258,29,0
+56,55,#Drug1 may increase the ulcerogenic activities of #Drug2.,1,1620,180,0
+57,56,#Drug1 may increase the hypotensive activities of #Drug2.,1,6755,751,0
+58,57,#Drug1 may decrease the stimulatory activities of #Drug2.,1,341,38,0
+59,58,The bioavailability of #Drug2 can be increased when combined with #Drug1.,1,33,4,0
+60,59,#Drug1 may increase the myelosuppressive activities of #Drug2.,1,365,40,0
+61,60,#Drug1 may increase the serotonergic activities of #Drug2.,1,2203,245,0
+62,61,#Drug1 may increase the excretion rate of #Drug2 which could result in a lower serum level and potentially a reduction in efficacy.,1,6386,710,0
+63,62,The risk or severity of bleeding can be increased when #Drug1 is combined with #Drug2.,1,5377,597,0
+64,63,#Drug1 can cause a decrease in the absorption of #Drug2 resulting in a reduced serum concentration and potentially a decrease in efficacy.,1,1226,136,0
+65,64,#Drug1 may increase the hyperkalemic activities of #Drug2.,1,396,44,0
+66,65,#Drug1 may increase the analgesic activities of #Drug2.,1,624,69,0
+67,66,The therapeutic efficacy of #Drug2 can be decreased when used in combination with #Drug1.,1,23951,2661,0
+68,67,#Drug1 may increase the hypertensive activities of #Drug2.,1,604,67,0
+69,68,#Drug1 may decrease the excretion rate of #Drug2 which could result in a higher serum level.,1,50652,5628,0
+70,69,The serum concentration of #Drug2 can be increased when it is combined with #Drug1.,1,22000,2444,0
+71,70,#Drug1 may increase the fluid retaining activities of #Drug2.,1,2264,252,0
+72,71,The serum concentration of #Drug2 can be decreased when it is combined with #Drug1.,1,6082,676,0
+73,72,#Drug1 may decrease the sedative activities of #Drug2.,1,807,90,0
+74,73,The serum concentration of the active metabolites of #Drug2 can be increased when #Drug2 is used in combination with #Drug1.,1,139,16,0
+75,74,#Drug1 may increase the hyperglycemic activities of #Drug2.,1,3790,421,0
+76,75,#Drug1 may increase the hepatotoxic activities of #Drug2.,1,126,14,0
+77,76,#Drug1 may increase the thrombogenic activities of #Drug2.,1,160,18,0
+78,77,#Drug1 may increase the arrhythmogenic activities of #Drug2.,1,5113,568,0
+79,78,#Drug1 may increase the hypokalemic activities of #Drug2.,1,2546,283,0
+80,79,#Drug1 may increase the vasopressor activities of #Drug2.,1,47,5,0
+81,80,#Drug1 may increase the tachycardic activities of #Drug2.,1,6594,733,0
+82,81,The risk of a hypersensitivity reaction to #Drug2 is increased when it is combined with #Drug1.,1,830,92,0

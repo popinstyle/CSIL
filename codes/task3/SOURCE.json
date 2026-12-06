@@ -1,0 +1,15 @@
+{
+  "source_root": "/Users/charly/Downloads/result_files/code_chidek_inspired_855",
+  "source_files": {
+    "MKG-FENN-task1.py": "0de9c0c122eb54ccb9ba59bba10a33d405180bea20a3963b1af2db2b6582fdce",
+    "modeltask1 2.py": "4ca8448863d2691d996512f75ee27c11574789771aa77d11bc2db4c988ad032c",
+    "MKG-FENN-task1-known-parent-new-isomer.py": "48e521972f7ea79b31902047b8dd20668f862702902fc1f50090b0ba07c5fac4"
+  },
+  "changes": [
+    "Renamed training/model files and updated the local model import.",
+    "Added uniform launcher and explicit task configuration.",
+    "Added --result_dir to isolate result outputs.",
+    "Added original default batch size 2048 to allowed CLI values.",
+    "Unified model names and class references to CSIL; removed source comments and docstrings."
+  ]
+}

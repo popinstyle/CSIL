@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "purpose": "Location-specific multi-atom metabolic/substrate-recognition substructures; exploratory follow-up to an already inspected cohort, not a prospectively registered benchmark.",
+  "definition_policy": "Targets and allowed components are fixed independently of current motif scores. Components require at least two bonded atoms. Full rings must remain complete. No generic atom overlap or global token-type matching.",
+  "anchors": {
+    "DB08496": {"name": "R-warfarin", "cip": "R", "reference_smiles": "CC(=O)C[C@H](c1ccccc1)c1c(O)c2ccccc2oc1=O"},
+    "DB14055": {"name": "S-warfarin", "cip": "S", "reference_smiles": "CC(=O)C[C@@H](c1ccccc1)c1c(O)c2ccccc2oc1=O"},
+    "DB09239": {"name": "Niguldipine", "cip": "S", "reference_smiles": "COC(=O)C1=C(C)NC(C)=C(C(=O)OCCCN2CCC(c3ccccc3)(c3ccccc3)CC2)[C@H]1c1cccc([N+](=O)[O-])c1"},
+    "DB14068": {"name": "Dexniguldipine", "cip": "R", "reference_smiles": "COC(=O)C1=C(C)NC(C)=C(C(=O)OCCCN2CCC(c3ccccc3)(c3ccccc3)CC2)[C@@H]1c1cccc([N+](=O)[O-])c1"}
+  },
+  "annotations": [
+    {
+      "id": "warfarin_coumarin_benzenoid", "name_zh": "香豆素骨架的稠合苯环", "category": "metabolic_substructure",
+      "reference_occurrences": [[14,15,16,17,18,19]], "component_occurrences": [[14,15,16,17,18,19]],
+      "definition": "Six-membered benzenoid ring of the coumarin scaffold, including chemical C7. The separate C9 phenyl ring is not this target.",
+      "evidence_note": "Region inferred from experimentally established C7 hydroxylation. The paper establishes an enzyme/site relationship in intact warfarin, not an independently metabolized benzene fragment.",
+      "sources": ["https://pubmed.ncbi.nlm.nih.gov/9416970/", "https://pubmed.ncbi.nlm.nih.gov/1581537/"],
+      "drug_evidence": {"DB08496": {"level": "human_enzyme_site_derived_region", "enzyme": "CYP1A2"}, "DB14055": {"level": "human_enzyme_site_derived_region", "enzyme": "CYP2C9"}}
+    },
+    {
+      "id": "warfarin_alpha_ketone", "name_zh": "含 C10 的酮侧链 C(=O)–CH2", "category": "metabolic_substructure",
+      "reference_occurrences": [[1,2,3]], "component_occurrences": [[1,2],[1,3]],
+      "definition": "Carbonyl carbon, carbonyl oxygen and alpha-methylene C10. Allowed native components: the contextual C=O and carbonyl-C10 C-C bond only.",
+      "evidence_note": "Both R and S have experimental CYP3A-mediated C10 hydroxylation evidence. Region is an operational biochemical context around C10; a carbonyl component alone does not prove hydroxylation or substrate specificity.",
+      "sources": ["https://pubmed.ncbi.nlm.nih.gov/20615193/", "https://pmc.ncbi.nlm.nih.gov/articles/PMC4494745/"],
+      "drug_evidence": {"DB08496": {"level": "recombinant_enzyme_site_derived_region", "enzyme": "CYP3A4/3A5/3A7"}, "DB14055": {"level": "recombinant_enzyme_site_derived_region", "enzyme": "CYP3A4/3A5/3A7"}}
+    },
+    {
+      "id": "warfarin_C9_phenyl", "name_zh": "C9 连接的苯基（底物识别候选）", "category": "substrate_recognition_candidate",
+      "reference_occurrences": [[5,6,7,8,9,10]], "component_occurrences": [[5,6,7,8,9,10]],
+      "definition": "Complete pendant phenyl ring attached to chemical C9. Coumarin benzenoid ring excluded.",
+      "evidence_note": "Modeling and CYP2C9 mutagenesis support a binding/orientation role consistent with aromatic interactions. R and S were examined, with strongest kinetic evidence for S. Not evidence that isolated phenyl is a CYP2C9 substrate or that all 152 C drugs act through this enzyme.",
+      "sources": ["https://pubmed.ncbi.nlm.nih.gov/10079071/", "https://pmc.ncbi.nlm.nih.gov/articles/PMC2713172/"],
+      "drug_evidence": {"DB08496": {"level": "CYP2C9_mutagenesis_recognition_candidate", "enzyme": "CYP2C9"}, "DB14055": {"level": "CYP2C9_mutagenesis_recognition_candidate", "enzyme": "CYP2C9"}}
+    },
+    {
+      "id": "dihydropyridine_core", "name_zh": "1,4-二氢吡啶完整六元环", "category": "metabolic_substructure_candidate",
+      "reference_occurrences": [[4,5,7,8,10,35]], "component_occurrences": [[4,5,7,8,10,35]],
+      "definition": "Complete 1,4-dihydropyridine ring; one nitrogen or one double bond is insufficient.",
+      "evidence_note": "Dexniguldipine pyridine metabolite M-1 measured in rats supports this candidate region. This does not identify a human CYP or establish the entire metabolite structure/transformation. Niguldipine is an explicit cross-enantiomer hypothesis.",
+      "sources": ["https://link.springer.com/article/10.1007/s002800050706"],
+      "drug_evidence": {"DB09239": {"level": "cross_enantiomer_metabolic_hypothesis", "enzyme": "unconfirmed"}, "DB14068": {"level": "rat_metabolite_derived_region_candidate", "enzyme": "unconfirmed"}}
+    },
+    {
+      "id": "dihydropyridine_esters", "name_zh": "3/5 位酯基（P-gp SAR 候选）", "category": "Pgp_SAR_candidate",
+      "reference_occurrences": [[1,2,3],[11,12,13]], "component_occurrences": [[1,2],[2,3],[11,12],[11,13]],
+      "definition": "Either complete ester C(=O)O occurrence; allowed native components are its C=O and acyl-C-O bonds. Alkyl-O bonds outside the ester core are excluded.",
+      "evidence_note": "Exploratory region motivated by niguldipine analog-series P-gp SAR. Neither exact ester atoms nor CYP metabolism are established as ground truth. Report separately from metabolism and substrate recognition.",
+      "sources": ["https://pubmed.ncbi.nlm.nih.gov/15585608/"],
+      "drug_evidence": {"DB09239": {"level": "analog_series_structural_candidate", "enzyme": "not_applicable_Pgp"}, "DB14068": {"level": "analog_series_structural_candidate", "enzyme": "not_applicable_Pgp"}}
+    },
+    {
+      "id": "piperidine_ring", "name_zh": "含叔胺的完整哌啶环（P-gp 候选）", "category": "Pgp_SAR_candidate",
+      "reference_occurrences": [[17,18,19,20,33,34]], "component_occurrences": [[17,18,19,20,33,34]],
+      "definition": "Complete piperidine ring surrounding the tertiary amine; nitrogen-only and external C-N bond hits are not accepted.",
+      "evidence_note": "N-methyl dexniguldipine experiments probe charge and intracellular accessibility for P-gp modulation. Expanding nitrogen to its six-membered ring is an explicit evaluation convention, not proof of ring metabolism. Niguldipine evidence is transferred.",
+      "sources": ["https://pubmed.ncbi.nlm.nih.gov/10739116/"],
+      "drug_evidence": {"DB09239": {"level": "cross_enantiomer_Pgp_hypothesis", "enzyme": "not_applicable_Pgp"}, "DB14068": {"level": "derivative_accessibility_region_candidate", "enzyme": "not_applicable_Pgp"}}
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "source_root": "/Users/charly/Downloads/result_files/code_chidek_inspired_855",
+  "source_files": {
+    "known_known_best/MKG-FENN-task1.py": "b5f249dc1158cf0050103a628b0cf78c768549952b797ad72dcc59dd12df7c5e",
+    "known_known_best/modeltask1 2.py": "4ca8448863d2691d996512f75ee27c11574789771aa77d11bc2db4c988ad032c",
+    "known_known_best/configs/protocol.json": "f0923bb73be4fbcb0629819ab8d9c24b5e13046622c4e99613517fa57d53843c",
+    "known_known_best/configs/bs512_lr1e-3.txt": "7cabed4f0df0ab386972135b2a9e4b66b81cd0fd44a773f795163d239686b465"
+  },
+  "changes": [
+    "Renamed training/model files and updated the local model import.",
+    "Added uniform launcher and explicit task configuration.",
+    "Unified model names and class references to CSIL; removed source comments and docstrings."
+  ]
+}

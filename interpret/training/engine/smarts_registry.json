@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "purpose": "Prespecified structural/site concordance annotations; not pair-specific enzyme ground truth.",
+  "anchors": {
+    "DB08496": {"name": "(R)-warfarin", "cip": "R", "isomeric_smarts": "CC(=O)C[C@H](c1ccccc1)c1c(O)c2ccccc2oc1=O"},
+    "DB14055": {"name": "(S)-Warfarin", "cip": "S", "isomeric_smarts": "CC(=O)C[C@@H](c1ccccc1)c1c(O)c2ccccc2oc1=O"},
+    "DB09239": {"name": "Niguldipine", "cip": "S", "isomeric_smarts": "COC(=O)C1=C(C)NC(C)=C(C(=O)OCCCN2CCC(c3ccccc3)(c3ccccc3)CC2)[C@H]1c1cccc([N+](=O)[O-])c1"},
+    "DB14068": {"name": "Dexniguldipine", "cip": "R", "isomeric_smarts": "COC(=O)C1=C(C)NC(C)=C(C(=O)OCCCN2CCC(c3ccccc3)(c3ccccc3)CC2)[C@@H]1c1cccc([N+](=O)[O-])c1"}
+  },
+  "annotations": [
+    {
+      "id": "warfarin_C7_hydroxylation", "name": "Warfarin chemical C7 oxidation site",
+      "smarts": "[c]1[c]([O;H1])[c]2[cH][cH][cH:7][cH][c]2[o][c]1=[O]", "target_maps": [7],
+      "category": "metabolic_site", "sources": ["https://pubmed.ncbi.nlm.nih.gov/9416970/"],
+      "note": "Chemical C7, not RDKit index 7. Both enantiomers share the site; CYP assignments differ. A matched motif does not resolve atoms within that motif.",
+      "drug_evidence": {
+        "DB08496": {"level": "direct_human_enzyme_site", "enzyme": "CYP1A2", "site_ground_truth": true},
+        "DB14055": {"level": "direct_human_enzyme_site", "enzyme": "CYP2C9", "site_ground_truth": true}
+      }
+    },
+    {
+      "id": "warfarin_C10_hydroxylation", "name": "Warfarin chemical C10 oxidation site",
+      "smarts": "[CH3][C](=[O])[CH2:10][CH]([c]1[cH][cH][cH][cH][cH]1)[c]1[c]([O])[c]2[cH][cH][cH][cH][c]2[o][c]1=[O]", "target_maps": [10],
+      "category": "metabolic_site", "sources": ["https://pubmed.ncbi.nlm.nih.gov/20615193/", "https://pmc.ncbi.nlm.nih.gov/articles/PMC4494745/"],
+      "note": "Prespecified R-warfarin CYP3A4 route. Other routes are not exhaustively annotated; unannotated is not negative.",
+      "drug_evidence": {"DB08496": {"level": "direct_human_enzyme_site", "enzyme": "CYP3A4", "site_ground_truth": true}}
+    },
+    {
+      "id": "dihydropyridine_core", "name": "1,4-dihydropyridine six-membered core",
+      "smarts": "[N;H1:1]1[C:2]=[C:3][C;H1:4][C:5]=[C:6]1", "target_maps": [1, 2, 3, 4, 5, 6],
+      "category": "metabolic_region_candidate", "sources": ["https://pubmed.ncbi.nlm.nih.gov/9443613/"],
+      "note": "Dexniguldipine pyridine M-1 measured in rats supports a candidate core region. No atom-resolved CYP3A4 ground truth; do not assume the complete M-1 transformation is solely dehydrogenation. Niguldipine annotation is transferred hypothesis only.",
+      "drug_evidence": {
+        "DB14068": {"level": "animal_metabolite_region_candidate", "enzyme": "unconfirmed", "site_ground_truth": false},
+        "DB09239": {"level": "transferred_structural_hypothesis", "enzyme": "unconfirmed", "site_ground_truth": false}
+      }
+    },
+    {
+      "id": "dihydropyridine_esters", "name": "3/5 ester functional groups",
+      "smarts": "[C;R][C:1](=[O:2])[O:3][C]", "target_maps": [1, 2, 3],
+      "category": "sar_region_candidate", "sources": ["https://pubmed.ncbi.nlm.nih.gov/15585608/"],
+      "note": "Analog-series P-glycoprotein SAR candidate, not a metabolic site. Any complete ester occurrence must be covered by selected motifs; partial overlap is not a hit.",
+      "drug_evidence": {
+        "DB14068": {"level": "analog_series_candidate", "enzyme": "not_applicable_Pgp", "site_ground_truth": false},
+        "DB09239": {"level": "analog_series_candidate", "enzyme": "not_applicable_Pgp", "site_ground_truth": false}
+      }
+    },
+    {
+      "id": "piperidine_tertiary_amine", "name": "Piperidine tertiary amine nitrogen",
+      "smarts": "[C][N;X3:1]1[C][C][C]([c]2[cH][cH][cH][cH][cH]2)([c]2[cH][cH][cH][cH][cH]2)[C][C]1", "target_maps": [1],
+      "category": "sar_region_candidate", "sources": ["https://pubmed.ncbi.nlm.nih.gov/10739116/"],
+      "note": "N-methyl dexniguldipine probes charge/accessibility and P-glycoprotein modulation, not an enzyme oxidation site. Niguldipine is an explicit transferred structural hypothesis.",
+      "drug_evidence": {
+        "DB14068": {"level": "derivative_charge_accessibility_candidate", "enzyme": "not_applicable_Pgp", "site_ground_truth": false},
+        "DB09239": {"level": "transferred_structural_hypothesis", "enzyme": "not_applicable_Pgp", "site_ground_truth": false}
+      }
+    }
+  ]
+}

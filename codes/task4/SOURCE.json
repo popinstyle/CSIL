@@ -1,0 +1,16 @@
+{
+  "source_root": "/Users/charly/Downloads/result_files/code_chidek_inspired_855",
+  "source_files": {
+    "code_task1_new_parent_new_parent_best/MKG-FENN-task1.py": "7959a721516496601abf31d2b6d5e31b530c873d18d4e1825d49b572a09d400a",
+    "code_task1_new_parent_new_parent_best/modeltask1 2.py": "81789aed0ae26814ad6bd050f2ec082d7dd287f1afab62cd0b25949344dad540",
+    "code_task1_new_parent_new_parent_best/combo_config.json": "7415d9e3ca3596f8b123e03c23d49be01a2a3a2f9b4f7850cf4509908eff401c",
+    "code_task1_new_parent_new_parent_best/combo_args.txt": "4e6e0f0ff66694bd4e7755223e9a4cf1d65d3b6b6887f63085be3d0fab384dd9"
+  },
+  "changes": [
+    "Renamed training/model files and updated the local model import.",
+    "Added uniform launcher and explicit task configuration.",
+    "Removed inter-drug query/key/value projections, pairwise attention and context-dependent motif fusion.",
+    "Replaced them with independent per-drug masked motif pooling; removed coattention_dim from model, CLI and configuration.",
+    "Unified model names and class references to CSIL; removed source comments and docstrings."
+  ]
+}
